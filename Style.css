@@ -1,0 +1,42 @@
+body {
+    background-color:  rgb(253, 203, 238);
+    text-align: center;
+}
+
+.Rosetta {
+    background-color: rgb(243, 133, 169);
+    border: 6px solid, rgb(241, 45, 111);
+    display: inline-block;
+}
+.Silver-Mist {
+    background-color: rgb(19, 151, 228);
+    border: 6px solid, rgb(4, 91, 253);
+    display: inline-block;
+}
+.Iridessa {
+    background-color: rgb(253, 166, 34);
+    border: 6px solid, rgb(253, 145, 4);
+    display: inline-block;
+}
+.Fawn {
+    background-color: rgb(71, 42, 8);
+    border: 6px solid, rgb(170, 107, 12);
+    display: inline-block;
+}
+.rosinha {
+    color: rgb(255, 0, 85);
+}
+.azulzinha {
+    color: rgb(4, 0, 255);
+}
+.amarelinha {
+    color: rgb(151, 88, 5);
+}
+.castanho {
+    color: rgb(212, 164, 101);
+}
+
+img{
+    width: 270px;
+    height: 400px;
+}
